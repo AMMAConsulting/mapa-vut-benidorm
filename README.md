@@ -1,6 +1,6 @@
 # Mapa de calor de viviendas de uso turístico (VUT) · Benidorm
 
-**Mapa:** https://josehino.github.io/mapa-vut-benidorm/
+**Mapa:** https://ammaconsulting.github.io/mapa-vut-benidorm/
 
 5.631 VUT en 752 edificios, 19.724 plazas (descarga del 01/10/2026).
 
